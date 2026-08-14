@@ -1,0 +1,943 @@
+{
+  "filename": "Perfect_VT_ANA_Binder.zip",
+  "status": "complete",
+  "summary": {
+    "found": 9,
+    "total_required": 109,
+    "missing": 100,
+    "readiness_score": 8
+  },
+  "sections": [
+    {
+      "section_code": "A",
+      "section_title": "Current Certificates",
+      "items": [
+        {
+          "code": "A001",
+          "description": "Certificate of Airworthiness (from Redelivering Airline), and if applicable the Airworthiness Review Certificate (ARC).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "A002",
+          "description": "Certificate of Registration (from Redelivering Airline).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "A003",
+          "description": "Certificate of Airworthiness for Export (if applicable).",
+          "status": "FOUND",
+          "matched_file": "A001_Airworthiness_Cert.pdf",
+          "confidence": 0.6804
+        },
+        {
+          "code": "A004",
+          "description": "Noise Certificate (or equivalent) e.g. AFM page.",
+          "status": "FOUND",
+          "matched_file": "A003_Noise_Certificate.pdf",
+          "confidence": 0.6371
+        },
+        {
+          "code": "A005",
+          "description": "Copy of Radio Station License (from Redelivering Airline), including installed list of all radio transmitting equipment.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "A006",
+          "description": "Aircraft De-Registration confirmation (if applicable).",
+          "status": "FOUND",
+          "matched_file": "A002_Registration_Cert.pdf",
+          "confidence": 0.7203
+        },
+        {
+          "code": "A007",
+          "description": "Burn Certification - Compliance with FAR 25.853 (or EASA equivalent) for seats, carpets, curtains, interior surfaces including in-combination burn certification (as applicable) (note - burn certificate may be contained in the AIR/ARL or type design / IPC).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "B",
+      "section_title": "Aircraft Maintenance Status Summaries (certified by designated airline representative)",
+      "items": [
+        {
+          "code": "B001",
+          "description": "Certified listing of Airframe Check / Inspection History / Maintenance Checks performed.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B002",
+          "description": "Certified status of Total Time in Service (Hours and Cycles).",
+          "status": "FOUND",
+          "matched_file": "B002_Total_Time_Status.pdf",
+          "confidence": 0.6913
+        },
+        {
+          "code": "B003",
+          "description": "Aircraft Flight Time Report / Aircraft Log Book / or Airline Maintenance Information System (MIS) utilization report (as applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B004",
+          "description": "Certified status of Airframe & Appliance (Component) Airworthiness Directives (including AD revision, applicability status and statement as to method of compliance e.g. modified/repaired/inspected).",
+          "status": "FOUND",
+          "matched_file": "B004_Airframe_AD_Status.pdf",
+          "confidence": 0.6483
+        },
+        {
+          "code": "B005",
+          "description": "Certified status of Airframe OEM Service Bulletins incorporated (may be included in combined Aircraft Modification Listing).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B006",
+          "description": "Certified status of all Airframe Non-OEM Modifications incorporated, including STC's (may be included in combined Aircraft Modification Listing).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B007",
+          "description": "Certified status of compliance with the Redelivering Airline's Approved Maintenance Program (AMP), including task listing, task source (to include applicable reference like MPD or other), Last Done/Next Due information, applicable Instructions for Continued Airworthiness, and any \"Out of Phase\" inspections.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B008",
+          "description": "Certified status of supplemental structural inspections (SSIs) or ALS items (Airbus) as applicable. Tasks may be incorporated in Last Done/Next Due listing.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B009",
+          "description": "Certified status of CPCP / ISIP Tasks (if applicable) - may be incorporated in Last Done/Next Due listing.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B010",
+          "description": "Certified status of Certification Maintenance Requirements (CMR) - may be incorporated in Last Done/Next Due listing.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B011",
+          "description": "Certified status of Airworthiness Limitation Items (ALIs) - may be incorporated in Last Done/Next Due listing.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B012",
+          "description": "Certified list of deferred maintenance items (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B013",
+          "description": "Certified status of installed Time Controlled Components, including detail of applicable airworthiness limitation parameter.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B014",
+          "description": "Certified status of Life Limited Airframe Parts indicating limitations, accumulated FH/FC/Cal (as applicable) consumed since new, and FH/FC/Cal (as applicable) remaining.",
+          "status": "FOUND",
+          "matched_file": "F016_Engine_LLP_Trace.pdf",
+          "confidence": 0.6105
+        },
+        {
+          "code": "B015",
+          "description": "Certified listing of Operator's current tracked Components (including applicable Engine Components), limited to components which do not have a life limit (e.g. LLP) nor are subject to periodic shop maintenance (i.e. HT/TCC Components), but which have an S/N tracked in the Operator's maintenance information system, showing P/N, S/N, date of installation, and Time & Cycles if available.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B016",
+          "description": "Certified Incident/Accident Clearance Statement (IATA / AWG format or equivalent) to include Aircraft, Engines, (and if applicable Propeller) covering the period of operation with Lessee.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B017",
+          "description": "Certified listing of internal and external structural repairs & allowable damage, including reference to applicable approved data, time limited items and instructions for continued airworthiness; plus certified map (Dent & Buckle File) of external repairs and allowable damage.",
+          "status": "FOUND",
+          "matched_file": "B017_Dent_and_Buckle_Map.pdf",
+          "confidence": 0.6545
+        },
+        {
+          "code": "B018",
+          "description": "Certified statement of Oil and Fluid types used in Aircraft, Engines and APU (may be included in Aircraft status statement).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B019",
+          "description": "Certified listing of installed Operator loadable software including part number and revision date (limited to software that affects the operation and control of the aircraft).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B020",
+          "description": "Evidence of aircraft operational capability (i.e. RVSM, RNP, ETOPS, Landing Category, MNPS, FANS, FM Immunity, 8.33 Spacing, ADS-B). May include reference to Component Listing (B015), AFM, Modification Listing, Operator's AMP to substantiate requirement.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B021",
+          "description": "Certified Flight Data Recorder report verifying that required parameters are within approved limits (following last commercial flight prior to Redelivery).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B022",
+          "description": "Approved Maintenance Program (AMP) summary of Redelivering Airline, including introduction summary pages, Last Done/Next Due listing, and for MPD derived tasks the MPD to AMP task cross reference table if different.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "B023",
+          "description": "Certified Cockpit Voice Recorder report verifying functionality and recording capability where verification is required by the AMP.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "C",
+      "section_title": "Aircraft Maintenance Records",
+      "items": [
+        {
+          "code": "C001",
+          "description": "Aircraft Technical Logs - minimum of last 3 years, or less if accepted by the Aircraft's next State of Registry (electronic or analogue format as available).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C002",
+          "description": "A Checks - the last complete cycle of 'A' Checks (or Operator Check equivalent), including Tally Sheet and CRS (minimum of last 3 years required).",
+          "status": "FOUND",
+          "matched_file": "C001_C_Check_Report.pdf",
+          "confidence": 0.6961
+        },
+        {
+          "code": "C003",
+          "description": "C Checks - the last complete cycle of 'C' Checks (or Operator Check equivalent), including Tally Sheet and CRS.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C004",
+          "description": "All Major Airframe scheduled Structural Check Packages (e.g. 6/12 Yr, 8/10/12 Yr, S4C/S8C etc.), (or Operator Check equivalent), including Tally Sheet and CRS (Structural Check Packages may be included in lesser Check Packages).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C005",
+          "description": "CPCP certified maintenance task cards (including level of corrosion found and rectification) (can be included in C002/003/004).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C006",
+          "description": "File for each applicable Airframe and Appliance (Component) AD (for Appliance/Component ADs accomplished off-wing to include Authorized Release Certificate and ICA) including AD copy, accomplishment instructions (i.e. EO/SB) and certified maintenance task cards.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C007",
+          "description": "File for each incorporated OEM Service Bulletin (limited to SBs accomplished on wing) including copy of SB, and certified maintenance task card (may be included in combined Aircraft Modification File).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C008",
+          "description": "File for each incorporated non-OEM modification (including STCs) including embodiment instructions, regulatory approval, copy of accomplishment DFP, Right To Use Letter, Manual supplements, Instructions for Continued Airworthiness and related Last Done/Next Due information (may be included in combined Aircraft Modification File).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C009",
+          "description": "Certified maintenance data for each Structural Repair and Allowable Damage (including dimensional information/remaining thickness if applicable, embodiment instructions, Instructions for Continued Airworthiness, revision of data used, and Regulatory or OEM approval if not within SRM).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C010",
+          "description": "Aircraft weight report reflecting current configuration.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C011",
+          "description": "Flight control balance status - original OEM data, and if applicable the latest certified maintenance task card.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C012",
+          "description": "Last Demonstration Flight report and relevant Technical Log (refers to end of lease Demonstration Flight if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C013",
+          "description": "Compass Deviation report including certified task card (last performed Operator task card) (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C014",
+          "description": "Current Hard Copy records inventory (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "C015",
+          "description": "In-service history to substantiate total life of controlling parameter of each LLP since manufacture (to include repair/modification data that affects the life limitation or changes the controlling parameter and update of logcard where applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "D",
+      "section_title": "Configuration Status",
+      "items": [
+        {
+          "code": "D001",
+          "description": "Layout of Passenger Accommodation (LOPA) drawing including Seat Part Numbers.",
+          "status": "FOUND",
+          "matched_file": "D001_LOPA_Drawing.pdf",
+          "confidence": 0.704
+        },
+        {
+          "code": "D002",
+          "description": "Galley Drawings.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "D003",
+          "description": "Emergency Equipment Drawing with item description and Part Numbers.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "D004",
+          "description": "Inventory of Loose and Galley Equipment.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "D005",
+          "description": "Inventory Listing of Avionics Units installed (E and E Bay) (if available or as incorporated in component listing).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "D006",
+          "description": "Electrical Load Analysis (either Current ELA or Original ELA plus any applicable supplements).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "E",
+      "section_title": "OEM Aircraft Delivery Records",
+      "items": [
+        {
+          "code": "E001",
+          "description": "Certificate of Airworthiness or Certificate of Airworthiness for Export at Manufacture (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E002",
+          "description": "OEM report of Airworthiness Directives incorporated at Manufacture.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E003",
+          "description": "OEM's original component fitted listing (e.g. Aircraft Inspection Report (Airbus) / Aircraft Readiness Log (Boeing)).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E004",
+          "description": "OEM's Repair/Alteration Report/Significant Repair Log.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E005",
+          "description": "OEM report of Modifications incorporated at manufacture.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E006",
+          "description": "Service Difficulty Reports (if any) / Delivery Inspection Report (as applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E007",
+          "description": "Production Aircraft Test Completion Record.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E008",
+          "description": "OEM Flight Logs (Hours and Cycles recorded).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E009",
+          "description": "Aircraft Historical / Miscellaneous Log (Boeing).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E010",
+          "description": "OEM Report of Landing Gear Life Limited Parts installed at Manufacture including Part Numbers and Serial Numbers (if not included in other documents).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E011",
+          "description": "Statement of the Aircraft eligible Type Certification.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E012",
+          "description": "Certified Aircraft Weighing Report at Manufacture.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E013",
+          "description": "Certificate of Conformance (if applicable to Aircraft type).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E014",
+          "description": "Production Flight Certificate (if applicable to Aircraft type).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E015",
+          "description": "Final Inspection Report (if applicable to Aircraft type).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E016",
+          "description": "Rigging Brochure (if applicable to Aircraft type).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E017",
+          "description": "Certificate of Sanitary Construction (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E018",
+          "description": "Detailed Specification / Technical Description Document (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E019",
+          "description": "Interior Finish Specification Document.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "E020",
+          "description": "Customer Checklist Document (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "F",
+      "section_title": "Engine Records (separate folder for each respective Engine)",
+      "items": [
+        {
+          "code": "F010",
+          "description": "Condition and Trend Monitoring Report (current Data).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F011",
+          "description": "Engine Log Book and/or Master record of Installation & Removals (as applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F012",
+          "description": "Last Borescope report (including video) (if required by lease).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F013",
+          "description": "Last Engine Test Cell report.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F014",
+          "description": "Last On-wing Maximum Power Assurance Ground Run (as performed during end of lease maintenance check if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F015",
+          "description": "Certified Engine Incident & Accident Clearance Statement for period of operation with Lessee (IATA / AWG format or equivalent, if not covered by Aircraft ICS in B016).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F016",
+          "description": "Certified Power Rating Operation history statement (including if applicable cycles of operation at different thrust ratings) - may be included in Disc Sheet or LLP tracking template.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F017",
+          "description": "Certified maintenance task cards for Specialist Engine Field Repairs since last shop visit (if applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F018",
+          "description": "Certified maintenance task cards for Fan Blade Distribution (including P/N, S/N, and Moment Weight information).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F019",
+          "description": "Certified inspection status and maintenance task card for last inspection of installed Engine Mounts (if not already covered by Last Done / Next Due listing).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F020",
+          "description": "Certified High Pressure Turbine Blade listing to include TSN/CSN/TSO/CSO (as applicable to the controlling parameter).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F021",
+          "description": "Copy of current OEM concessions (e.g. Customer Departure Record (CDR-GE/CFM), One Time Concession (OTC-PW/IAE) or Technical Variance (TV-RR)) as applicable.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "F022",
+          "description": "Certified Engine component listing including serialized line replaceable units as tracked by redelivery operator (if not already supplied in B015), including TSN/CSN/TSO/CSO (if available).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "G",
+      "section_title": "APU",
+      "items": [
+        {
+          "code": "G009",
+          "description": "In-service history to substantiate total life of controlling parameter of each LLP since manufacturer (to include repair/modification data that affects the life limitation or changes the controlling parameter, and update of logcard where applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "G010",
+          "description": "Certified status of compliance with the Redelivering Airline's Approved Maintenance Program, including task listing, task source (to include MPD reference), Last Done/Next Due information, applicable Instructions for Continued Airworthiness, and any \"Out of Phase\" inspections for installed APU if not contained in B007.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "H",
+      "section_title": "Component Records",
+      "items": [
+        {
+          "code": "H001",
+          "description": "Authorised Release Certificate for each Time Controlled Component per OEM classification (including last overhaul / repair / shop test report as applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "H002",
+          "description": "Authorised Release Certificate for each operator tracked component (requirement to produce related component certificate is subject to lease agreement or Redelivering Lessee's regulatory authority oversight).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "I",
+      "section_title": "Landing Gears (separate folder for each respective Landing Gear)",
+      "items": [
+        {
+          "code": "I001",
+          "description": "OEM report of Life Limited Parts installed at Manufacture (for installed Landing Gear), including Part Number and Serial Number.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "I002",
+          "description": "Authorised Release Certificate from last Overhaul of each major Landing Gear Assembly plus Authorised Release Certificate for any subsequent repairs.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "I003",
+          "description": "Certified status of Life Limited Parts of each Landing Gear showing cycle limit, cycles consumed since new, and cycles remaining.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "I004",
+          "description": "Last Overhaul Shop Report plus any subsequent Repair Shop Reports.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "I005",
+          "description": "In-service history to substantiate total life of controlling parameter of each LLP since manufacturer (to include repair/modification data that affects the life limitation or changes the controlling parameter, and update of logcard where applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "J",
+      "section_title": "Manuals (as applicable at EOL in then current format and redacted as appropriate to protect operator proprietary data; manuals sourceable from an OEM directly, e.g. AirbusWorld/MyBoeingFleet, are excluded)",
+      "items": [
+        {
+          "code": "J013",
+          "description": "Engine Illustrated Parts Manual.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "J014",
+          "description": "Master Minimum Equipment List.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "J015",
+          "description": "OEM's Maintenance Planning Document.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "J016",
+          "description": "Dispatch Deviation Procedures Guide.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "J017",
+          "description": "OEM's Cabin Crew Operating Manual (if applicable to Aircraft type).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "J018",
+          "description": "Passenger Seat Manuals (CMM & IPC), subject to proprietary data restrictions.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "J019",
+          "description": "Galley CMM.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "section_code": "K",
+      "section_title": "Propellers (separate folder for each respective Propeller)",
+      "items": [
+        {
+          "code": "K001",
+          "description": "Certified Total Time In Service (Hours and Cycles) of each Propeller.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K002",
+          "description": "Certified status of Propeller Airworthiness Directives (including applicability status and statement as to method of compliance e.g. modified/repaired/inspected).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K003",
+          "description": "Certified status of incorporated Propeller OEM Service Bulletins.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K004",
+          "description": "Certified status of incorporated Propeller Non-OEM modifications including STC's with applicable regulatory approval.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K005",
+          "description": "Log Book and/or Master Record of Installation & Removals for each Propeller (as applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K006",
+          "description": "Certified Time Controlled Component / Life Limited Parts Listing (as applicable) for each Propeller, including detail of applicable airworthiness limitation parameter.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K007",
+          "description": "Last Overhaul Shop Report plus any subsequent Repair Shop Reports.",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K008",
+          "description": "In-service history to substantiate total life of controlling parameter of each LLP since manufacturer, OR for each Time Controlled Component a copy of the Authorised Release Certificate (including as applicable the last overhaul/repair/shop test report, and update of logcard where applicable).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        },
+        {
+          "code": "K009",
+          "description": "Certified Propeller Incident & Accident Clearance Statement for period of operation with Lessee (IATA / AWG format or equivalent, if not covered by Aircraft ICS in B016).",
+          "status": "MISSING",
+          "matched_file": null,
+          "confidence": null
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "A001",
+    "A002",
+    "A005",
+    "A007",
+    "B001",
+    "B003",
+    "B005",
+    "B006",
+    "B007",
+    "B008",
+    "B009",
+    "B010",
+    "B011",
+    "B012",
+    "B013",
+    "B015",
+    "B016",
+    "B018",
+    "B019",
+    "B020",
+    "B021",
+    "B022",
+    "B023",
+    "C001",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C008",
+    "C009",
+    "C010",
+    "C011",
+    "C012",
+    "C013",
+    "C014",
+    "C015",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "E001",
+    "E002",
+    "E003",
+    "E004",
+    "E005",
+    "E006",
+    "E007",
+    "E008",
+    "E009",
+    "E010",
+    "E011",
+    "E012",
+    "E013",
+    "E014",
+    "E015",
+    "E016",
+    "E017",
+    "E018",
+    "E019",
+    "E020",
+    "F010",
+    "F011",
+    "F012",
+    "F013",
+    "F014",
+    "F015",
+    "F016",
+    "F017",
+    "F018",
+    "F019",
+    "F020",
+    "F021",
+    "F022",
+    "G009",
+    "G010",
+    "H001",
+    "H002",
+    "I001",
+    "I002",
+    "I003",
+    "I004",
+    "I005",
+    "J013",
+    "J014",
+    "J015",
+    "J016",
+    "J017",
+    "J018",
+    "J019",
+    "K001",
+    "K002",
+    "K003",
+    "K004",
+    "K005",
+    "K006",
+    "K007",
+    "K008",
+    "K009"
+  ]
+}

@@ -1,0 +1,26 @@
+
+services:
+  # 1. The Object Storage Server (S3 Alternative)
+  minio:
+    image: minio/minio:latest
+    container_name: indigo_minio_redelivery
+    ports:
+      - "9000:9000" # API Port
+      - "9001:9001" # Web Console Port
+    environment:
+      MINIO_ROOT_USER: "admin"
+      MINIO_ROOT_PASSWORD: "SuperSecretPassword123"
+    command: server /data --console-address ":9001"
+    volumes:
+      - minio_data:/data
+
+  # 2. The Message Broker
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: indigo_rabbitmq_redelivery
+    ports:
+      - "5672:5672"   # Core message port
+      - "15672:15672" # Web Dashboard port
+
+volumes:
+  minio_data:

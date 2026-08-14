@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndiGo | Redelivery Readiness Index</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            margin: 0;
+            padding: 40px;
+        }
+        .dashboard-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border-top: 4px solid #0033a0;
+        }
+        h2 {
+            margin-top: 0;
+            color: #0033a0;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .upload-zone {
+            border: 2px dashed #ccc;
+            padding: 40px;
+            text-align: center;
+            background-color: #fafafa;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #0033a0;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        button:hover { background-color: #002277; }
+
+        .progress-container {
+            margin-top: 20px;
+            display: none;
+        }
+        .progress-bar-bg {
+            background-color: #eee;
+            border-radius: 3px;
+            height: 20px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .progress-bar-fill {
+            background-color: #0033a0;
+            height: 100%;
+            width: 0%;
+            transition: width 0.2s;
+        }
+        #status-text {
+            margin-top: 8px;
+            font-size: 13px;
+            color: #555;
+            font-weight: bold;
+        }
+
+        /* --- RESULTS --- */
+        #results-container {
+            display: none;
+            margin-top: 30px;
+            border-top: 2px solid #eee;
+            padding-top: 20px;
+        }
+
+        .audit-header {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+        .score-gauge {
+            flex: 0 0 auto;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: #fff;
+            font-weight: bold;
+            background-color: #999;
+        }
+        .score-gauge .score-value { font-size: 26px; line-height: 1; }
+        .score-gauge .score-label { font-size: 10px; opacity: 0.85; text-transform: uppercase; }
+        .score-good { background-color: #1e8e3e; }
+        .score-warn { background-color: #e8a33d; }
+        .score-bad  { background-color: #d93025; }
+
+        .audit-meta h3 { margin: 0 0 6px 0; color: #0033a0; }
+        .audit-meta p { margin: 2px 0; font-size: 13px; color: #555; }
+        .audit-meta .filename { font-weight: bold; color: #333; }
+
+        .section-block {
+            margin-bottom: 14px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .section-block summary {
+            cursor: pointer;
+            padding: 10px 14px;
+            background-color: #eef1f8;
+            font-weight: bold;
+            color: #0033a0;
+            list-style: none;
+        }
+        .section-block summary::-webkit-details-marker { display: none; }
+        .section-block summary .section-count {
+            float: right;
+            font-weight: normal;
+            color: #555;
+            font-size: 12px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #fff;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+            font-size: 13px;
+            vertical-align: top;
+        }
+        th {
+            background-color: #fafafa;
+            color: #555;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+        .code-cell { white-space: nowrap; font-weight: bold; color: #555; width: 60px; }
+        .status-pill {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: bold;
+            color: #fff;
+            white-space: nowrap;
+        }
+        .status-FOUND { background-color: #1e8e3e; }
+        .status-MISSING { background-color: #d93025; }
+        .status-PENDING { background-color: #999; }
+        .match-detail { font-size: 12px; color: #777; margin-top: 2px; }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <h2>Aircraft Tail Binder Ingestion</h2>
+        <p>Select the IATA-compliant ZIP folder containing the aircraft's technical records.</p>
+
+        <div class="upload-zone">
+            <input type="file" id="file-input" accept=".zip,.pdf">
+            <br><br>
+            <button id="upload-btn">Upload to Enterprise Storage</button>
+        </div>
+
+        <div class="progress-container" id="progress-container">
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-bar"></div>
+            </div>
+            <div id="status-text">Requesting secure upload token...</div>
+        </div>
+
+        <!-- RESULTS SECTION -->
+        <div id="results-container">
+            <div class="audit-header">
+                <div class="score-gauge" id="score-gauge">
+                    <div class="score-value" id="score-value">--</div>
+                    <div class="score-label">Ready</div>
+                </div>
+                <div class="audit-meta">
+                    <h3>AI Audit Report</h3>
+                    <p>Tail Binder: <span class="filename" id="audit-filename">--</span></p>
+                    <p id="audit-summary-text">--</p>
+                </div>
+            </div>
+
+            <div id="sections-container">
+                <!-- Populated by JS: one <details class="section-block"> per schema section -->
+            </div>
+        </div>
+    </div>
+
+    <script src="upload.js"></script>
+</body>
+</html>

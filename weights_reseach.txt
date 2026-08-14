@@ -1,0 +1,169 @@
+# Redelivery Document Weighting — Methodology & Sources
+
+## Read this first: a licensing issue that predates the weighting question
+
+Your `document_schema.json` was built by transcribing IATA's Annex II ("Typical
+Redelivery Records") from *Guidance Material and Best Practices for Aircraft
+Leases*, 4.1 Edition (IATA, effective December 2025, ISBN 978-92-9272-242-5).
+That document's terms of use state:
+
+> "You must not use... this Publication in conjunction with any Artificial
+> Intelligence tools including without limitation, to generate any outputs
+> based on IATA Content and Publication (such as copies, summaries, analyses,
+> predictions, modifications or other derivative works)."
+
+That restriction applies to the schema itself (an AI-generated transcription
+of IATA's document structure) and would apply to any further AI-driven
+analysis of that same content. **This methodology therefore does not use
+IATA's document at all.** Every source below is independent: public
+international/national aviation law, or industry publications with no such
+restriction. Before this weighting (or the underlying schema) goes into a
+production scoring system, it's worth a direct check with whoever manages
+your IATA membership on whether your organization's license permits this use
+— I can't determine that from here.
+
+## Why there is no single "correct" numeric weight per document
+
+No public source assigns a specific importance score to individual redelivery
+document line items — document criticality is set by each lease agreement,
+individually negotiated between lessor and lessee, and by each jurisdiction's
+regulator. One industry source makes this explicit:
+
+> "Lease agreements and associated redelivery requirements will often be
+> different, and consequently the list of documentation will be different, as
+> items can be added and/or removed from this list."
+> — *Redelivery Considerations in Aircraft Operating Leases*, Shannon Ackert,
+> Aircraft Monitor, 2014, p.25
+
+What **is** independently verifiable is which *categories* of documents are
+legally mandatory to operate/register/transfer an aircraft (public law, not
+negotiable) versus which are standard industry practice (negotiable, but
+near-universal) versus which are administrative reference material. That
+distinction is what this framework is built on.
+
+## Sources used
+
+1. **Convention on International Civil Aviation ("Chicago Convention"),
+   1944** — Articles 29, 30, 31. Public international law (ICAO), binding on
+   193 contracting states. https://treaties.un.org/doc/publication/unts/volume%2015/volume-15-ii-102-english.pdf
+2. **ICAO Annex 8 — Airworthiness of Aircraft** — technical standards
+   underlying Certificate of Airworthiness issuance.
+   https://www.icao.int/sites/default/files/postalhistory/annex_8_airworthiness_of_aircraft.htm
+3. **14 CFR Part 39 (FAA) — Airworthiness Directives**, specifically §39.7
+   and §39.9. Public U.S. federal regulation.
+   https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-39
+4. **14 CFR Appendix H to Part 25 (FAA) — Instructions for Continued
+   Airworthiness**, and AC 25-19A (Certification Maintenance Requirements).
+   Public U.S. federal regulation / FAA advisory circular.
+   https://www.law.cornell.edu/cfr/text/14/appendix-H_to_part_25 ·
+   https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25-19A.pdf
+5. **"Redelivery Considerations in Aircraft Operating Leases,"** Shannon
+   Ackert (SVP Commercial Operations, Jackson Square Aviation), Aircraft
+   Monitor, Version 1.0, October 2014. Independent industry publication, not
+   affiliated with IATA. https://www.aircraftmonitor.com/uploads/1/5/9/9/15993320/redelivery_considerations_in_acft_op_leases___v1.pdf
+
+## Tier framework
+
+| Tier | Label | Weight | Test |
+|---|---|---|---|
+| **1** | Legally Blocking | **10** | Without this document, the aircraft cannot be legally registered, operated, or transferred across jurisdictions — a matter of binding law, not lease negotiation. |
+| **2** | Safety & High-Value Technical | **6** | Directly substantiates airworthiness or protects high-value assets (engines, LLPs, structural integrity); absence creates a major safety-review burden or real value/marketability impairment, even without being an immediate legal block on its own. |
+| **3** | Standard Contractual / Supporting | **3** | Expected redelivery documentation per near-universal industry practice; its absence is a process/completeness gap, individually negotiable per lease. |
+| **4** | Reference / Administrative | **1** | Manuals, drawings, and historical reference material; several are explicitly optional in your own schema if sourceable directly from the OEM. |
+
+**Tier 1 basis, specifically:**
+- Certificate of Airworthiness, Certificate of Registration, Radio Station
+  License — required to be carried aboard any aircraft in international
+  navigation (Chicago Convention Art. 29); CoA specifically must be issued
+  by the State of Registry (Art. 31).
+- Export Certificate of Airworthiness / De-registration — required to
+  complete a cross-jurisdiction transfer; without it the aircraft cannot be
+  re-registered by a new operator (Aircraft Monitor, 2014, §2.2.2: *"failure
+  on the part of the regulatory authority to issue the CoA implies that the
+  lessor cannot pass the aircraft onto a subsequent lessee... it would be
+  illegal for the operator to fly the aircraft"*).
+- Airworthiness Directive (AD) compliance status — 14 CFR §39.7: *"Anyone who
+  operates a product that does not meet the requirements of an applicable
+  airworthiness directive is in violation... each time you operate the
+  aircraft."*
+- Airworthiness Limitation Items (ALI) / Certification Maintenance
+  Requirements (CMR) — 14 CFR Appendix H to Part 25 requires the
+  Airworthiness Limitations section be "FAA-approved" and states it
+  "specifies maintenance required under §§ 43.16 and 91.403" — i.e., legally
+  mandatory maintenance, not optional best practice.
+
+**Tier 2 basis:** Aircraft Monitor (2014) explicitly singles out engine
+condition as warranting "the greatest detail of information" among
+maintenance items given engines are "the most expensive maintenance cost
+drivers" (§2.2.1.A), and separately notes that "there are rules requiring
+owner/operators to track the timing... of their Life-Limited Parts" even
+though full back-to-birth traceability itself is not universally mandated
+(p.7) — i.e., LLP status is safety/regulatory-adjacent even where the exact
+paper trail is a commercial rather than legal requirement.
+
+**Tier 3 / 4 basis:** Everything not tied to a specific legal or safety-value
+citation above defaults to Tier 3 (if it's a current-status operational
+record expected by standard industry practice) or Tier 4 (if it's a manual,
+drawing, or historical/manufacture-era record superseded by current
+documentation elsewhere in the schema).
+
+## Honest limitations — read before using this for a go/no-go decision
+
+- **This is a defensible starting framework, not a validated model.** Beyond
+  the Tier 1 items (which have direct legal citations), tier assignment for
+  the other 98 items is my reasoned application of the categories above, not
+  a unique citation per item. A real weighting model should be reviewed by
+  your own airworthiness/compliance engineers, who understand your specific
+  lease terms — lease agreements can and do reclassify what's "critical"
+  (see the Aircraft Monitor quote above).
+- **The Tier 2 boundary is the softest one.** 48 of 109 items landed in Tier
+  2 — deliberately, since most substantive maintenance records are safety-
+  adjacent without being individually law-mandated. If your team wants finer
+  granularity, splitting Tier 2 into "structural/engine-critical" vs.
+  "component-level" would be the natural next refinement.
+- **Some items were judgment calls I'd flag explicitly for review:**
+  - `A007` (Burn Certification) — sits at Tier 2. It's a binding FAR
+    25.853/CS-25 regulatory requirement, but conditional ("if applicable")
+    and narrower in scope than a registration-level certificate — reasonable
+    people could argue Tier 1.
+  - `B020` (operational capability evidence — RVSM/ETOPS/RNP etc.) — Tier 2.
+    For a specific route network this could be operationally blocking
+    (Tier 1) even though it doesn't affect the base Certificate of
+    Airworthiness.
+  - `E010` (OEM landing gear LLP report at manufacture) — bumped to Tier 2
+    rather than Tier 3/4 like its sibling E-section items, since it's the
+    "birth" record underpinning LLP back-to-birth traceability specifically
+    flagged as commercially significant in the Aircraft Monitor source.
+
+## Full 109-item weighting table
+
+See `document_schema_weighted.json` for the machine-readable version (each
+item now carries `criticality_tier`, `criticality_label`, and `weight`
+fields alongside the existing `code`/`description`). Summary distribution:
+
+| Tier | Weight | Item count |
+|---|---|---|
+| 1 — Legally Blocking | 10 | 11 |
+| 2 — Safety & High-Value Technical | 6 | 48 |
+| 3 — Standard Contractual / Supporting | 3 | 27 |
+| 4 — Reference / Administrative | 1 | 23 |
+
+## Suggested formula change
+
+Your current `master_worker.py` computes:
+
+```python
+readiness_score = round((found_count / total_count) * 100, 1)
+```
+
+A weighted version, using the new `weight` field:
+
+```python
+found_weight = sum(item["weight"] for item in matched_items)
+total_weight = sum(item["weight"] for section in schema["sections"] for item in section["items"])
+readiness_score = round((found_weight / total_weight) * 100, 1)
+```
+
+This changes what a missing document costs the score: a missing Tier 1
+certificate now costs roughly 10x what a missing Tier 4 manual costs,
+instead of both costing an identical 1/109th under the current flat count.

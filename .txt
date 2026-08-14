@@ -1,0 +1,15 @@
+aircraft-redelivery-mvp/
+│
+├── backend/                  <-- Python (Flask) Orchestrator
+│   ├── app.py                # The main Flask API router
+│   ├── minio_client.py       # Code to generate Pre-Signed URLs via boto3
+│   ├── rabbit_publisher.py   # Code to send the "Upload Complete" message
+│   └── requirements.txt      # Python dependencies (flask, boto3, pika)
+│
+├── frontend/                 <-- Vanilla JS / HTML Dashboard
+│   ├── index.html            # Clean, institutional dashboard interface
+│   └── upload.js             # The JavaScript handling multipart chunk uploading
+│
+├── data_samples/             <-- Store your massive test PDFs here
+│
+└── docker-compose.yml        <-- The infrastructure magic key

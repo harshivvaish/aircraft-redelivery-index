@@ -1,0 +1,18 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data & heavy uploads (e.g. MinIO temp files, heavy test PDFs)
+*.zip
+*.pdf
+
+# Large files and datasets
+*.csv
+*.zip
+*.pdf
+extracted_binders/
